@@ -1,0 +1,15 @@
+<div class="bg-dark border-right p-3" id="sidebar">
+  <h3 class="text-white">MyGifsApp</h3>
+  <hr class="text-white">
+
+  <!-- @for (gif of gifService.printGifs(); track gif; let idx = $index) { -->
+  <div class="list-group list-reset">
+    <button class="list-group-item list-group-item-action" 
+    *ngFor="let tag of tags;"
+    (click) ="searchAgain(tag)"
+    >
+      {{ tag | titlecase }}
+    </button>
+  </div>
+  <!-- } -->
+</div>

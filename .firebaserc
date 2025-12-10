@@ -1,0 +1,13 @@
+{
+  "projects": {
+    "default": "mygifsapp",
+    "gifs-app": "gifs-app-two",
+    "gifApp": "gif-appn",
+    "firebase login": "gifs-app-9508c",
+    "gifsApp": "gifs-app-9508c",
+    "gif-app": "gif-app-f6a0e",
+    "GifApp": "mygifsapp"
+  },
+  "targets": {},
+  "etags": {}
+}
